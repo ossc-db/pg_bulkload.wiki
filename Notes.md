@@ -1,0 +1,1 @@
+Miscellaneous notes about bulk-loading in general and tools available to use with PostgreSQL, with pg_bulkload as a working example.
