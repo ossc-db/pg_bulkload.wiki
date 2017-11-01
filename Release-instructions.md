@@ -1,0 +1,1 @@
+Follow the following instructions when releasing a new version of pg_bulkload.
