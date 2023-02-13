@@ -1,7 +1,7 @@
 - Dockerfile
 
 ```
-# cat Dockerfile
+$ cat Dockerfile
 FROM rockylinux/rockylinux:9
 
 # proxy settings if you need
@@ -42,9 +42,9 @@ CMD /usr/pgsql-15/bin/pg_bulkload --version
 
 ```
 # build pg_bulkload
-> docker build -t rockey_build_pg_bulkload .
+$ docker build -t rockey_build_pg_bulkload .
 
 # check the version
-> docker run rockey_build_pg_bulkload
+$ docker run rockey_build_pg_bulkload
 pg_bulkload 3.1.20
 ```
