@@ -4,8 +4,8 @@
 # cat Dockerfile
 FROM rockylinux/rockylinux:9
 
-# proxy settings
-RUN echo "proxy=http://proxy.rdh.ecl.ntt.co.jp:20066" >> /etc/dnf/dnf.conf
+# proxy settings if you need
+# RUN echo "proxy=http://XXX:YYYY" >> /etc/dnf/dnf.conf
 
 # packages
 RUN dnf install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-9-x86_64/pgdg-redhat-repo-latest.noarch.rpm \
